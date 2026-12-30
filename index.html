@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9D Wellness Audit</title>
+<meta name="claude:search" content="Website prototype for the 9D Wellness Audit, a lifestyle self-assessment across nine dimensions of life. Visitors choose dimensions, answer multiple-choice questions, and get a lotus-shaped score report with habits, a PDF and a progress dashboard, in English, Hindi or Marathi. Told through a 3D glass figure standing in a nine-petal lotus. Also known as a wellness quiz, lifestyle assessment or wheel of life.">
+<meta name="description" content="Understand yourself, assess your lifestyle and improve your wellness across nine dimensions of life.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3a2c'/%3E%3Cg fill='none' stroke='%23e3c77f' stroke-width='1.6'%3E%3Cpath d='M16 24C11 18 12 11 16 7c4 4 5 11 0 17zM16 24C9 23 6 18 6 12c6 1 9 6 10 12zM16 24c7-1 10-6 10-12-6 1-9 6-10 12z'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#eaf3ee">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.min.js">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+<img class="still" src="assets/img/still.webp" alt="" loading="lazy">
+<div id="intro" aria-hidden="true"><i></i><i></i><i></i><p></p></div>
+<header id="top"></header>
+<main id="main" tabindex="-1"><noscript><p style="padding:20vh 8vw">This assessment needs JavaScript to run.</p></noscript></main>
+<svg id="leads" aria-hidden="true"></svg>
+<div id="tags"></div>
+<footer id="foot"></footer>
+<dialog id="consult" aria-labelledby="consult-t"></dialog>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/art.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+<script type="module" src="js/stage.js"></script>
+</body>
+</html>
